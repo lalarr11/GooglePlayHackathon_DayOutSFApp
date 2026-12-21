@@ -86,4 +86,5 @@ The server exposes two endpoints. Both take JSON `{"username": "...", "password"
 
 ## Creators
 Lalar Rajpurohit, Alexander Melgar, Alvin Tulud, Saul Lopez Bueno
+
 **Mentor:** Alex Berry
