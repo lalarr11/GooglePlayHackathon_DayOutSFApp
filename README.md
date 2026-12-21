@@ -2,9 +2,7 @@
 
 Plan a day out, mapped. DayOut lets you filter outing routes by how you travel, how long you have, your budget, and group size, then see a route's stops pinned on a map.
 
-Built for a hackathon.
-
-> **Demo:** _add your demo link or video here_
+Built for a Google Play Hackathon, August 2026 (App Placed in the Top 5, out of 100+ participants)
 
 ## What's in this repo
 
