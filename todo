@@ -1,0 +1,3 @@
+NOTE YOU MUST RUN 2 TERMINALS
+- cd server then run `dart run bin/server.dart` to start the backend server
+- cd .. then run `flutter run --dart-define=API_BASE_URL=http://localhost:8081` to start the Flutter app
