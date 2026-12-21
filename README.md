@@ -32,25 +32,45 @@ Hackathon scope: route data is sample data, and filters, ratings and reviews, an
 
 ## Run it locally
 
-You need [Flutter](https://docs.flutter.dev/get-started/install), [Dart](https://dart.dev/get-dart), and MySQL. The app lives in [`dayout/`](https://github.com/lalarr11/GooglePlayHackathon_DayOutSFApp/tree/main/dayout).
+The app is in `dayout/`. You need [Flutter](https://docs.flutter.dev/get-started/install), Chrome, and a [Google Maps API key](https://developers.google.com/maps/documentation/javascript/get-api-key).
 
+**1. Clone the repo**
 ```bash
-# Terminal 1: backend (needs a MySQL database with a `user` table: id, username, password_hash)
-cd dayout/server
-dart pub get
-DB_HOST=127.0.0.1 DB_USER=root DB_PASSWORD=<password> DB_NAME=<db> dart run bin/server.dart
+git clone https://github.com/lalarr11/GooglePlayHackathon_DayOutSFApp.git
+cd GooglePlayHackathon_DayOutSFApp/dayout
+```
 
-# Terminal 2: app (add your Google Maps API key in dayout/web/index.html)
-cd dayout
+**2. Add your Maps key.** In `web/index.html`, replace the key after `maps.googleapis.com/maps/api/js?key=`.
+
+**3. Run the app**
+```bash
 flutter pub get
 flutter run -d chrome --dart-define=API_BASE_URL=http://localhost:8081
 ```
+Click **Skip for testing** on the login popup to explore the app without a backend.
+
+**Optional: enable login and registration** (needs MySQL)
+
+1. Create the database:
+```sql
+CREATE DATABASE dayout;
+USE dayout;
+CREATE TABLE user (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  username VARCHAR(255) NOT NULL UNIQUE,
+  password_hash VARCHAR(255) NOT NULL
+);
+```
+2. In a second terminal, start the backend:
+```bash
+cd GooglePlayHackathon_DayOutSFApp/dayout/server
+dart pub get
+DB_HOST=127.0.0.1 DB_PORT=3306 DB_USER=root DB_PASSWORD=<your password> DB_NAME=dayout dart run bin/server.dart
+```
+You should see `Server listening on http://0.0.0.0:8081`.
 
 ## Creators
 
-- Lalar Rajpurohit
-- Alexander Melgar
-- Alvin Tulud
-- Saul Lopez Bueno
+Lalar Rajpurohit, Alexander Melgar, Alvin Tulud, Saul Lopez Bueno
 
 **Mentor:** Alex Berry
