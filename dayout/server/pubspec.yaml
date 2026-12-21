@@ -1,0 +1,20 @@
+name: dayout_server
+description: Backend API for the DayOut app. Holds the real MySQL credentials and exposes /login and /register over HTTP so the Flutter app (including the web build) never talks to the database directly.
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  shelf: ^1.4.1
+  shelf_router: ^1.1.4
+  mysql_client: ^0.0.27
+  bcrypt: ^1.1.3
+
+dev_dependencies:
+  lints: ^3.0.0
+
+# After adding this file, run `dart pub get` from this directory. If any
+# of the above versions no longer resolve, pub's error message will
+# suggest the closest available version — bump the constraint and retry.

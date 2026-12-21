@@ -1,0 +1,23 @@
+name: dayout
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_maps_flutter: ^2.5.3 # Check pub.dev for the latest version
+  google_fonts: ^6.1.0
+  mysql_client: ^0.0.27
+  http: ^1.2.0
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
