@@ -5,7 +5,6 @@ Plan a day out, mapped. DayOut lets you filter outing routes by how you travel, 
 Built for a hackathon.
 
 > **Demo:** _add your demo link or video here_
-> **Team:** _add names here_
 
 ## What's in this repo
 
@@ -84,3 +83,7 @@ The server exposes two endpoints. Both take JSON `{"username": "...", "password"
 
 - `POST /register`
 - `POST /login`
+
+## Creators
+Lalar Rajpurohit, Alexander Melgar, Alvin Tulud, Saul Lopez Bueno
+**Mentor:** Alex Berry
